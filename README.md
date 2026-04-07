@@ -27,6 +27,17 @@ This repository is a cleaned public snapshot of a project I still update from ti
 - Water reminder mode on Android and desktop
 - Optional Linux integration with the external `vigilante.timer` service
 
+## Screenshots
+
+### Desktop
+
+![Desktop reminders](./docs/screenshots/desktop-reminders.png)
+![Desktop pomodoro](./docs/screenshots/desktop-pomodoro.png)
+
+### Android
+
+![Android app](./docs/screenshots/android-app.png)
+
 ## Quick start
 
 ### Backend
