@@ -1,0 +1,37 @@
+# Build outputs
+**/build/
+**/bin/
+**/obj/
+
+# Desktop generated files
+Lembrei.Desktop/Makefile
+Lembrei.Desktop/moc_*.cpp
+Lembrei.Desktop/moc_*.h
+Lembrei.Desktop/ui_*.h
+Lembrei.Desktop/qrc_*.cpp
+Lembrei.Desktop/*.o
+Lembrei.Desktop/*.a
+Lembrei.Desktop/*.so
+Lembrei.Desktop/*.pro.user*
+Lembrei.Desktop/CMakeCache.txt
+Lembrei.Desktop/cmake_install.cmake
+Lembrei.Desktop/.qmake.stash
+Lembrei.Desktop/lembrei-desktop
+
+# Android local state
+Lembrei.Android/.gradle/
+Lembrei.Android/local.properties
+Lembrei.Android/.idea/
+Lembrei.Android/out/
+Lembrei.Android/captures/
+
+# Databases
+Lembrei.Api/reminder.db
+Lembrei.Api/reminder.db-shm
+Lembrei.Api/reminder.db-wal
+Lembrei.Android/*.db
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store

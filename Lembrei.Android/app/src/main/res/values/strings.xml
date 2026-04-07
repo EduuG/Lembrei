@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lembrei</string>
+    <string name="notification_channel_name">Task reminders</string>
+    <string name="notification_channel_description">Notifications for due tasks</string>
+</resources>
