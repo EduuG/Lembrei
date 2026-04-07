@@ -36,7 +36,7 @@ This repository is a cleaned public snapshot of a project I still update from ti
 
 ### Android
 
-![Android app](./docs/screenshots/android-app.png)
+<img src="./docs/screenshots/android-app.png" alt="Android app" width="320" />
 
 ## Quick start
 
